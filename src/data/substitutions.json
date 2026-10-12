@@ -1,0 +1,12 @@
+[
+  { "id": "sub-001", "original": "palm oil", "replacement": "vegetable oil + 1 tsp paprika", "note": "Paprika gives a similar color. The flavor is milder." },
+  { "id": "sub-002", "original": "scotch bonnet pepper", "replacement": "habanero pepper", "note": "Nearly the same heat and fruity flavor. Use half for a milder dish." },
+  { "id": "sub-003", "original": "egusi (melon seeds)", "replacement": "ground pumpkin seeds", "note": "Pumpkin seeds (pepitas) ground fine give a similar thick, nutty texture." },
+  { "id": "sub-004", "original": "berbere spice", "replacement": "paprika + cayenne + ginger + cinnamon + cloves", "note": "Mix about 2 tbsp paprika with 1 tsp each of the others." },
+  { "id": "sub-005", "original": "niter kibbeh (spiced butter)", "replacement": "butter + a pinch of cardamom and turmeric", "note": "Gently simmer the spices in butter for a few minutes." },
+  { "id": "sub-006", "original": "preserved lemon", "replacement": "fresh lemon zest + a pinch of salt", "note": "Add near the end so the flavor stays bright." },
+  { "id": "sub-007", "original": "ras el hanout", "replacement": "cumin + coriander + cinnamon + turmeric", "note": "Use equal parts, about 1 tsp each." },
+  { "id": "sub-008", "original": "tamarind paste", "replacement": "lime juice + a little brown sugar", "note": "Use 2 tbsp lime juice and 1 tsp sugar per 1 tbsp tamarind." },
+  { "id": "sub-009", "original": "collard greens (sukuma wiki)", "replacement": "kale or spinach", "note": "Spinach cooks much faster, so add it at the end." },
+  { "id": "sub-010", "original": "chicken", "replacement": "chickpeas or firm tofu", "note": "A good vegetarian swap. Reduce the cooking time." }
+]

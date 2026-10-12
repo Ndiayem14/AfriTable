@@ -1,0 +1,813 @@
+[
+  {
+    "id": "ng-jollof-rice",
+    "name": "Jollof Rice",
+    "countryId": "NG",
+    "description": "Smoky, spicy rice cooked in a rich tomato and pepper sauce. A party favorite across West Africa.",
+    "servings": 4,
+    "prepMinutes": 60,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "long grain parboiled rice",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "tomatoes, blended",
+        "amount": 4,
+        "unit": "large"
+      },
+      {
+        "name": "red bell pepper, blended",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "scotch bonnet pepper",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "onion, chopped",
+        "amount": 1,
+        "unit": "large"
+      },
+      {
+        "name": "tomato paste",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "vegetable oil",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "chicken stock",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Rinse the rice until the water runs mostly clear, then set aside.",
+      "Blend the tomatoes, bell peppers, and scotch bonnet into a smooth sauce.",
+      "Heat the oil, fry the onion until soft, then add the tomato paste and cook for 5 minutes.",
+      "Pour in the blended sauce and simmer until it thickens and the oil rises to the top, about 20 minutes.",
+      "Add the stock and rice, stir once, cover tightly, and cook on low heat for 30 minutes.",
+      "Fluff with a fork and serve hot with fried plantain."
+    ],
+    "substitutionIds": [
+      "sub-002",
+      "sub-001"
+    ]
+  },
+  {
+    "id": "ng-egusi-soup",
+    "name": "Egusi Soup",
+    "countryId": "NG",
+    "description": "A thick, nutty soup of ground melon seeds with leafy greens, traditionally served with pounded yam.",
+    "servings": 6,
+    "prepMinutes": 50,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "ground egusi (melon seeds)",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "palm oil",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "spinach or bitterleaf, chopped",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "onion, chopped",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "scotch bonnet pepper",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "beef or smoked fish",
+        "amount": 1,
+        "unit": "lb"
+      },
+      {
+        "name": "stock",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Heat the palm oil and fry the onion for 2 minutes.",
+      "Mix the ground egusi with a little water into a paste and spoon it into the oil in small lumps.",
+      "Fry gently for 10 minutes without stirring too much so the lumps form.",
+      "Add the stock, pepper, and meat or fish, then simmer for 20 minutes.",
+      "Stir in the greens and cook for 5 more minutes.",
+      "Serve with pounded yam, fufu, or rice."
+    ],
+    "substitutionIds": [
+      "sub-003",
+      "sub-001",
+      "sub-002"
+    ]
+  },
+  {
+    "id": "et-doro-wat",
+    "name": "Doro Wat",
+    "countryId": "ET",
+    "description": "Ethiopia's celebrated chicken stew, slow-cooked with onions, berbere, and spiced butter, served with injera.",
+    "servings": 6,
+    "prepMinutes": 90,
+    "difficulty": "Hard",
+    "ingredients": [
+      {
+        "name": "chicken drumsticks",
+        "amount": 2,
+        "unit": "lb"
+      },
+      {
+        "name": "red onions, finely chopped",
+        "amount": 4,
+        "unit": "large"
+      },
+      {
+        "name": "berbere spice",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "niter kibbeh (spiced butter)",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic, minced",
+        "amount": 4,
+        "unit": "cloves"
+      },
+      {
+        "name": "ginger, grated",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "hard-boiled eggs",
+        "amount": 6,
+        "unit": ""
+      },
+      {
+        "name": "water or stock",
+        "amount": 1.5,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Cook the onions in a dry pot over medium heat, stirring often, until they soften and reduce, about 20 minutes.",
+      "Add the spiced butter, garlic, and ginger and cook for 5 minutes.",
+      "Stir in the berbere and cook for 10 minutes, adding splashes of water so it doesn't burn.",
+      "Add the chicken and the water or stock, cover, and simmer for 40 minutes until tender.",
+      "Add the peeled boiled eggs and simmer for 10 more minutes.",
+      "Serve with injera."
+    ],
+    "substitutionIds": [
+      "sub-004",
+      "sub-005"
+    ]
+  },
+  {
+    "id": "et-shiro",
+    "name": "Shiro Wat",
+    "countryId": "ET",
+    "description": "A smooth, savory chickpea stew seasoned with berbere. A beloved vegan staple in Ethiopian homes.",
+    "servings": 4,
+    "prepMinutes": 35,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "shiro powder (ground chickpeas)",
+        "amount": 0.75,
+        "unit": "cup"
+      },
+      {
+        "name": "red onion, finely chopped",
+        "amount": 1,
+        "unit": "large"
+      },
+      {
+        "name": "garlic, minced",
+        "amount": 3,
+        "unit": "cloves"
+      },
+      {
+        "name": "berbere spice",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "oil or spiced butter",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "water",
+        "amount": 3,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Cook the onion in a pot until soft, then add the oil, garlic, and berbere.",
+      "Pour in the water and bring to a gentle boil.",
+      "Whisk in the shiro powder slowly so no lumps form.",
+      "Simmer on low for 20 minutes, stirring often, until thick and smooth.",
+      "Serve with injera or flatbread."
+    ],
+    "substitutionIds": [
+      "sub-004",
+      "sub-005"
+    ]
+  },
+  {
+    "id": "gh-red-red",
+    "name": "Red Red",
+    "countryId": "GH",
+    "description": "A hearty black-eyed pea stew in a red palm oil sauce, served with sweet fried plantain.",
+    "servings": 4,
+    "prepMinutes": 60,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "black-eyed peas, cooked",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "palm oil",
+        "amount": 0.25,
+        "unit": "cup"
+      },
+      {
+        "name": "onion, chopped",
+        "amount": 1,
+        "unit": "large"
+      },
+      {
+        "name": "tomatoes, blended",
+        "amount": 3,
+        "unit": ""
+      },
+      {
+        "name": "scotch bonnet pepper",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "ripe plantains",
+        "amount": 3,
+        "unit": ""
+      },
+      {
+        "name": "ginger, grated",
+        "amount": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Heat the palm oil and fry the onion and ginger until golden.",
+      "Add the blended tomatoes and pepper and cook for 15 minutes.",
+      "Add the cooked beans and simmer for 20 minutes until thick and glossy.",
+      "Slice the plantains and fry them until deep golden brown on both sides.",
+      "Serve the beans with the fried plantain on the side."
+    ],
+    "substitutionIds": [
+      "sub-001",
+      "sub-002"
+    ]
+  },
+  {
+    "id": "sn-yassa-chicken",
+    "name": "Chicken Yassa",
+    "countryId": "SN",
+    "description": "Chicken marinated in lemon and mustard, then simmered with sweet caramelized onions.",
+    "servings": 4,
+    "prepMinutes": 75,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "chicken thighs",
+        "amount": 2,
+        "unit": "lb"
+      },
+      {
+        "name": "onions, thinly sliced",
+        "amount": 5,
+        "unit": "large"
+      },
+      {
+        "name": "lemon juice",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Dijon mustard",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "garlic, minced",
+        "amount": 4,
+        "unit": "cloves"
+      },
+      {
+        "name": "vegetable oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "cooked rice, to serve",
+        "amount": 4,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Mix the lemon juice, mustard, garlic, onions, salt, and pepper, then marinate the chicken for at least 1 hour.",
+      "Grill or brown the chicken pieces on both sides, then set aside.",
+      "Cook the marinated onions in oil until soft and golden, about 15 minutes.",
+      "Return the chicken to the pot with a splash of water and simmer for 30 minutes.",
+      "Serve over rice with the onion sauce."
+    ],
+    "substitutionIds": [
+      "sub-010",
+      "sub-006"
+    ]
+  },
+  {
+    "id": "ma-chicken-tagine",
+    "name": "Chicken Tagine",
+    "countryId": "MA",
+    "description": "Tender chicken slow-cooked with preserved lemon, olives, and warm spices.",
+    "servings": 4,
+    "prepMinutes": 80,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "chicken thighs",
+        "amount": 2,
+        "unit": "lb"
+      },
+      {
+        "name": "onion, sliced",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "garlic, minced",
+        "amount": 4,
+        "unit": "cloves"
+      },
+      {
+        "name": "ras el hanout",
+        "amount": 2,
+        "unit": "tsp"
+      },
+      {
+        "name": "preserved lemon",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "green olives",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "olive oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "chicken stock",
+        "amount": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Season the chicken with ras el hanout, salt, and pepper.",
+      "Brown the chicken in olive oil, then set aside.",
+      "Cook the onion and garlic in the same pot until soft.",
+      "Return the chicken, add the stock, cover, and simmer for 40 minutes.",
+      "Add the preserved lemon and olives and cook for 10 more minutes.",
+      "Serve with couscous or crusty bread."
+    ],
+    "substitutionIds": [
+      "sub-007",
+      "sub-006",
+      "sub-010"
+    ]
+  },
+  {
+    "id": "ma-harira",
+    "name": "Harira",
+    "countryId": "MA",
+    "description": "A warming tomato, lentil, and chickpea soup traditionally eaten to break the fast in Ramadan.",
+    "servings": 6,
+    "prepMinutes": 60,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "canned tomatoes",
+        "amount": 1,
+        "unit": "can (14 oz)"
+      },
+      {
+        "name": "brown lentils",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "chickpeas, cooked",
+        "amount": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "onion, chopped",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "celery, chopped",
+        "amount": 2,
+        "unit": "stalks"
+      },
+      {
+        "name": "cinnamon",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "fresh cilantro and parsley",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "vegetable stock",
+        "amount": 5,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Sauté the onion and celery in a little oil until soft.",
+      "Add the tomatoes, lentils, cinnamon, and stock.",
+      "Simmer for 30 minutes until the lentils are tender.",
+      "Add the chickpeas and herbs and cook for 10 more minutes.",
+      "Serve hot with a squeeze of lemon and dates on the side."
+    ],
+    "substitutionIds": [
+      "sub-007"
+    ]
+  },
+  {
+    "id": "za-bobotie",
+    "name": "Bobotie",
+    "countryId": "ZA",
+    "description": "A baked, lightly curried minced meat dish topped with a golden egg custard.",
+    "servings": 6,
+    "prepMinutes": 75,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "ground beef or lamb",
+        "amount": 1.5,
+        "unit": "lb"
+      },
+      {
+        "name": "onion, chopped",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "curry powder",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "raisins",
+        "amount": 0.25,
+        "unit": "cup"
+      },
+      {
+        "name": "chutney",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "bread, soaked in milk",
+        "amount": 2,
+        "unit": "slices"
+      },
+      {
+        "name": "eggs",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "milk",
+        "amount": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F (175°C).",
+      "Cook the onions, then add the meat, curry powder, and salt and brown well.",
+      "Squeeze the milk from the bread and mix the bread into the meat with the raisins and chutney.",
+      "Press the mixture into a baking dish.",
+      "Whisk the eggs with the milk and pour over the top.",
+      "Bake for 35 minutes until the topping is set and golden. Serve with yellow rice."
+    ],
+    "substitutionIds": [
+      "sub-008",
+      "sub-010"
+    ]
+  },
+  {
+    "id": "ke-sukuma-ugali",
+    "name": "Sukuma Wiki with Ugali",
+    "countryId": "KE",
+    "description": "Sautéed collard greens with tomatoes and onions, served with firm maize porridge (ugali).",
+    "servings": 4,
+    "prepMinutes": 35,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "collard greens (sukuma wiki), sliced",
+        "amount": 2,
+        "unit": "bunches"
+      },
+      {
+        "name": "onion, sliced",
+        "amount": 1,
+        "unit": "large"
+      },
+      {
+        "name": "tomatoes, chopped",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "garlic, minced",
+        "amount": 2,
+        "unit": "cloves"
+      },
+      {
+        "name": "cooking oil",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "white maize flour",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "water",
+        "amount": 4,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Fry the onion and garlic in oil until soft, then add the tomatoes and cook down.",
+      "Add the greens and a splash of water, then cook for 8 to 10 minutes.",
+      "For the ugali, boil the water and slowly stir in the maize flour.",
+      "Keep stirring and pressing with a wooden spoon for about 10 minutes until it forms a firm dough.",
+      "Shape the ugali into a mound and serve with the greens."
+    ],
+    "substitutionIds": [
+      "sub-009"
+    ]
+  },
+  {
+    "id": "ke-chapati",
+    "name": "Chapati",
+    "countryId": "KE",
+    "description": "Soft, layered flatbread pan-fried until golden. A staple at every Kenyan celebration.",
+    "servings": 6,
+    "prepMinutes": 50,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "all-purpose flour",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "warm water",
+        "amount": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "vegetable oil",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "salt",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "sugar",
+        "amount": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Mix the flour, salt, and sugar, then add 2 tbsp oil and the warm water to make a soft dough.",
+      "Knead for 8 minutes and rest the dough for 30 minutes.",
+      "Divide into balls, roll each flat, brush with oil, roll up into a coil, and flatten again.",
+      "Cook each chapati in a hot dry pan, brushing with oil, until golden spots appear on both sides."
+    ],
+    "substitutionIds": []
+  },
+  {
+    "id": "sn-thieboudienne",
+    "name": "Thieboudienne",
+    "countryId": "SN",
+    "description": "Senegal's national dish: fish and vegetables simmered in a tomato sauce, served over flavorful rice.",
+    "servings": 6,
+    "prepMinutes": 90,
+    "difficulty": "Hard",
+    "ingredients": [
+      {
+        "name": "white fish fillets",
+        "amount": 2,
+        "unit": "lb"
+      },
+      {
+        "name": "broken or long grain rice",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "tomato paste",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "onion, chopped",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "carrots, cut in chunks",
+        "amount": 3,
+        "unit": ""
+      },
+      {
+        "name": "cabbage wedges",
+        "amount": 4,
+        "unit": ""
+      },
+      {
+        "name": "scotch bonnet pepper",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "tamarind paste",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "vegetable oil",
+        "amount": 0.5,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Blend half the onion with garlic, parsley, and pepper into a paste and stuff it into slits cut in the fish.",
+      "Fry the fish briefly in oil until lightly golden, then set aside.",
+      "Fry the remaining onion, add the tomato paste, and cook for 5 minutes.",
+      "Add water, the carrots, cabbage, and tamarind and simmer for 25 minutes, then remove the vegetables.",
+      "Cook the rice in the remaining sauce until tender and slightly crisp on the bottom.",
+      "Serve the rice topped with the fish and vegetables."
+    ],
+    "substitutionIds": [
+      "sub-008",
+      "sub-002"
+    ]
+  },
+  {
+    "id": "ci-kedjenou",
+    "name": "Kédjenou",
+    "countryId": "CI",
+    "description": "A slow-braised chicken and vegetable stew from Côte d'Ivoire, cooked in its own juices with no added water.",
+    "servings": 4,
+    "prepMinutes": 90,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "chicken pieces",
+        "amount": 2,
+        "unit": "lb"
+      },
+      {
+        "name": "onion, sliced",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "tomatoes, chopped",
+        "amount": 3,
+        "unit": ""
+      },
+      {
+        "name": "garlic, minced",
+        "amount": 4,
+        "unit": "cloves"
+      },
+      {
+        "name": "ginger, grated",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "habanero or scotch bonnet pepper",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "eggplant, cubed",
+        "amount": 1,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Place the chicken, onions, tomatoes, garlic, ginger, pepper, and eggplant in a heavy pot with a tight lid.",
+      "Season with salt and cook on low heat without adding water.",
+      "Every 10 minutes, hold the lid on and gently shake the pot to mix.",
+      "Cook for about 75 minutes until the chicken is very tender in its own juices.",
+      "Serve with rice, attiéké, or plantain."
+    ],
+    "substitutionIds": [
+      "sub-002"
+    ]
+  },
+  {
+    "id": "bw-seswaa",
+    "name": "Seswaa with Pap",
+    "countryId": "BW",
+    "description": "Botswana's celebration dish: beef slow-cooked until tender, pounded, and served with soft maize porridge (pap).",
+    "servings": 6,
+    "prepMinutes": 180,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "beef chuck or brisket",
+        "amount": 3,
+        "unit": "lb"
+      },
+      {
+        "name": "salt",
+        "amount": 2,
+        "unit": "tsp"
+      },
+      {
+        "name": "onion, halved",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "water",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "maize meal (for pap)",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "water (for pap)",
+        "amount": 4,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Place the beef, salt, onion, and water in a heavy pot.",
+      "Cover and simmer gently for about 2.5 hours until the meat falls apart.",
+      "Drain most of the liquid, then pound or shred the meat with a wooden spoon until fine.",
+      "For the pap, boil the water and slowly stir in the maize meal until thick, then cook for 15 minutes.",
+      "Serve the meat with the pap and a side of greens or relish."
+    ],
+    "substitutionIds": []
+  }
+]

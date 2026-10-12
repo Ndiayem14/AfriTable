@@ -1,0 +1,74 @@
+[
+  {
+    "id": "SN",
+    "name": "Senegal",
+    "region": "West Africa",
+    "capital": "Dakar",
+    "color": "#1b7f5c",
+    "description": "Tangy marinades of lemon and onion, with fish and rice at the center."
+  },
+  {
+    "id": "GH",
+    "name": "Ghana",
+    "region": "West Africa",
+    "capital": "Accra",
+    "color": "#b5451b",
+    "description": "Comforting stews with beans, plantains, and fragrant palm oil."
+  },
+  {
+    "id": "NG",
+    "name": "Nigeria",
+    "region": "West Africa",
+    "capital": "Abuja",
+    "color": "#2e7d32",
+    "description": "Bold, spicy flavors built on peppers, tomatoes, and rich stews."
+  },
+  {
+    "id": "MA",
+    "name": "Morocco",
+    "region": "North Africa",
+    "capital": "Rabat",
+    "color": "#a3262a",
+    "description": "Slow-cooked tagines and soups scented with warm spices."
+  },
+  {
+    "id": "KE",
+    "name": "Kenya",
+    "region": "East Africa",
+    "capital": "Nairobi",
+    "color": "#7a3b1d",
+    "description": "Hearty everyday meals of greens, maize, and fresh flatbreads."
+  },
+  {
+    "id": "ET",
+    "name": "Ethiopia",
+    "region": "East Africa",
+    "capital": "Addis Ababa",
+    "color": "#c28a00",
+    "description": "Shared meals served on injera with layered berbere spice."
+  },
+  {
+    "id": "CI",
+    "name": "Ivory Coast",
+    "region": "West Africa",
+    "capital": "Yamoussoukro",
+    "color": "#d9731a",
+    "description": "Slow-braised stews, grilled fish, and cassava-based sides from Côte d'Ivoire."
+  },
+  {
+    "id": "ZA",
+    "name": "South Africa",
+    "region": "Southern Africa",
+    "capital": "Pretoria",
+    "color": "#2b5f9e",
+    "description": "A blend of Cape Malay, Dutch, and Indigenous cooking traditions."
+  },
+  {
+    "id": "BW",
+    "name": "Botswana",
+    "region": "Southern Africa",
+    "capital": "Gaborone",
+    "color": "#2a8fbd",
+    "description": "Simple, hearty meals of slow-cooked beef and soft maize porridge."
+  }
+]
