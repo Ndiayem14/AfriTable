@@ -9,7 +9,7 @@ export default function Header() {
     <header className="site-header">
       <div className="container header-inner">
         <NavLink to="/" className="brand" aria-label="AfriTable home">
-          <Logo size={38} />
+          <Logo size={48} />
           <span className="brand-name">AfriTable</span>
         </NavLink>
         <nav className="nav" aria-label="Main">

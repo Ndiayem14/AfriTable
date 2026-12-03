@@ -75,7 +75,7 @@ function RecipeView({ recipe }) {
           recipe={recipe}
           countryName={country?.name}
           title={`Ask about ${recipe.name}`}
-          suggestions={['Can I make this spicier?', 'What can I serve with it?', 'Can I prepare it ahead?']}
+          suggestions={['Can I make this spicier?', 'What can I serve with it?', 'Can I prepare it ahead?', 'What is the story of this dish?']}
         />
       </div>
     </article>

@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="container footer-grid">
         <div>
           <div className="brand footer-brand">
-            <Logo size={34} />
+            <Logo size={44} />
             <span className="brand-name">AfriTable</span>
           </div>
           <p className="footer-text">Explore African recipes country by country. Scale servings, find ingredient swaps, and collect Passport stamps.</p>
