@@ -254,6 +254,31 @@ input:focus, select:focus { border-color: var(--brand); outline: none; box-shado
 .bubble.typing { color: #8a7560; font-style: italic; }
 .bubble.err { align-self: flex-start; background: color-mix(in srgb, var(--bad) 10%, #fff); border: 1px solid var(--bad); }
 .chat-form { display: flex; gap: 10px; margin-top: 6px; }
-.chat-form input { flex: 1; font: inherit; padding: 11px 14px; border-radius: 12px; border: 2px solid var(--line); }
+.chat-form input { flex: 1; min-width: 0; font: inherit; padding: 11px 14px; border-radius: 12px; border: 2px solid var(--line); }
 .chat-form input:focus { outline: none; border-color: var(--brand); }
 .chat-note { margin: 10px 0 0; font-size: 0.8rem; color: #8a7560; }
+
+
+/* ---- Phone fixes (Dec 2026) ---- */
+/* Chat: never let the Send button push the page wider than the screen */
+.chat-form .btn { flex-shrink: 0; }
+
+@media (max-width: 640px) {
+  /* Menu: logo on top, then all 7 links in a neat 4-column grid (always visible) */
+  .site-header { min-width: 0; }
+  .header-inner { flex-direction: column; align-items: stretch; gap: 8px; padding: 8px 0 10px; min-width: 0; }
+  .brand { align-self: flex-start; }
+  .nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; min-width: 0; }
+  .nav-link { text-align: center; white-space: nowrap; padding: 6px 4px; font-size: 0.85rem; }
+  /* Chat: smaller Send button on phones */
+  .chat { padding: 16px; }
+  .chat-form .btn { padding-left: 14px; padding-right: 14px; }
+}
+
+/* ---- Real food photos (Dec 2026) ---- */
+.img-box img { transition: transform 0.4s ease; }
+.recipe-card:hover .img-box img { transform: scale(1.05); }
+/* Soft dark fade at the bottom of card photos so the country flag label stays readable */
+.rc-media .img-box::after { content: ''; position: absolute; inset: auto 0 0 0; height: 45%; background: linear-gradient(to top, rgba(0,0,0,0.35), transparent); pointer-events: none; }
+.photo-credit { position: absolute; right: 10px; bottom: 8px; z-index: 2; max-width: calc(100% - 20px); padding: 3px 9px; border-radius: 999px; background: rgba(0,0,0,0.55); color: #fff; font-size: 0.72rem; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.photo-credit:hover { background: rgba(0,0,0,0.75); text-decoration: underline; }

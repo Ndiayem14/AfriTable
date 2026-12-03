@@ -35,7 +35,7 @@ export default function Footer() {
       </div>
       <div className="container footer-bottom">
         <span>AfriTable · CSC 493 Capstone · by Mustafa</span>
-        <span>Recipes are simplified home versions of traditional dishes. Flags: flag-icons (MIT).</span>
+        <span>Recipes are simplified home versions of traditional dishes. Food photos: Wikimedia Commons contributors (credits on each recipe page). Flags: flag-icons (MIT).</span>
       </div>
     </footer>
   )

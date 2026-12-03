@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Flag from './Flag'
 import Logo from './Logo'
+import photos from '../data/photos.json'
 
 const BADGES = [
   { code: 'NG', name: 'Nigeria', style: { top: '6%', left: '8%' } },
@@ -10,14 +11,15 @@ const BADGES = [
   { code: 'ZA', name: 'South Africa', style: { bottom: '2%', left: '18%' } },
 ]
 
-// Hero picture: uses public/images/hero.jpg if you add one, otherwise an illustrated bowl with flag badges.
+// Hero picture: a real photo of jollof rice (free photo from Wikimedia Commons).
+// If it can't load, it shows the illustrated bowl instead. Flag badges float around it.
 export default function HeroArt() {
   const [noPhoto, setNoPhoto] = useState(false)
   return (
     <div className="hero-art">
       <div className="hero-glow" />
       {!noPhoto ? (
-        <img className="hero-photo" src="./images/hero.jpg" alt="African dishes" onError={() => setNoPhoto(true)} />
+        <img className="hero-photo" src={photos['ng-jollof-rice'].url} alt="A plate of jollof rice" onError={() => setNoPhoto(true)} />
       ) : (
         <div className="hero-bowl"><Logo size={230} /></div>
       )}

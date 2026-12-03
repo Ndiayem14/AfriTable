@@ -2,6 +2,13 @@ import { useEffect, useRef, useState } from 'react'
 import { FaPaperPlane, FaRobot } from 'react-icons/fa'
 import { useChat } from '../hooks/useChat'
 
+// Removes Markdown symbols (**bold**, # headings) so AI answers read as clean text.
+function cleanReply(text) {
+  return text
+    .replace(/\*\*(.+?)\*\*/g, '$1')
+    .replace(/^#{1,6}\s+/gm, '')
+}
+
 export default function ChatBox({ recipe, countryName, suggestions, title = 'Ask the AfriTable assistant' }) {
   const { messages, loading, error, ask } = useChat(recipe, countryName)
   const [text, setText] = useState('')
@@ -32,7 +39,9 @@ export default function ChatBox({ recipe, countryName, suggestions, title = 'Ask
           </div>
         )}
         {messages.map((m, i) => (
-          <div key={i} className={m.role === 'user' ? 'bubble me' : 'bubble ai'}>{m.content}</div>
+          <div key={i} className={m.role === 'user' ? 'bubble me' : 'bubble ai'}>
+            {m.role === 'user' ? m.content : cleanReply(m.content)}
+          </div>
         ))}
         {loading && <div className="bubble ai typing">Thinking…</div>}
         {error && <div className="bubble err" role="alert">{error}</div>}

@@ -49,7 +49,7 @@ function RecipeView({ recipe }) {
               </button>
             </div>
           </div>
-          <RecipeImage recipe={recipe} className="detail-img" />
+          <RecipeImage recipe={recipe} className="detail-img" showCredit />
         </div>
       </div>
 

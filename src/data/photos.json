@@ -1,0 +1,86 @@
+{
+  "bw-seswaa": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Seswaa_avec_bogobe.jpg/1280px-Seswaa_avec_bogobe.jpg",
+    "artist": "Kalanga",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seswaa_avec_bogobe.jpg"
+  },
+  "ci-kedjenou": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kedjenou.JPG/1280px-Kedjenou.JPG",
+    "artist": "Serein",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kedjenou.JPG"
+  },
+  "et-doro-wat": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ethiopian_wat.jpg/1280px-Ethiopian_wat.jpg",
+    "artist": "stu_spivack",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ethiopian_wat.jpg"
+  },
+  "et-shiro": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Taita_and_shiro.jpg",
+    "artist": "Temesgen Woldezion",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Taita_and_shiro.jpg"
+  },
+  "gh-red-red": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Red_red_and_ripe_plantain.jpg",
+    "artist": "daSupremo",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_red_and_ripe_plantain.jpg"
+  },
+  "ke-chapati": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Chapati_kenya.jpg/1280px-Chapati_kenya.jpg",
+    "artist": "safaritravelplus",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chapati_kenya.jpg"
+  },
+  "ke-sukuma-ugali": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ugali_%26_Sukuma_Wiki.jpg",
+    "artist": "Paresh Jai",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ugali_%26_Sukuma_Wiki.jpg"
+  },
+  "ma-chicken-tagine": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sweet_%26_sour_chicken_Tajine_-_Morocco.JPG/1280px-Sweet_%26_sour_chicken_Tajine_-_Morocco.JPG",
+    "artist": "Lghazaouivlad",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sweet_%26_sour_chicken_Tajine_-_Morocco.JPG"
+  },
+  "ma-harira": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Harira..JPG/1280px-Harira..JPG",
+    "artist": "Miansari66",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Harira..JPG"
+  },
+  "ng-egusi-soup": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Egusi_soup_with_pounded_yam_and_assorted_meats.jpg",
+    "artist": "Onyenachi64",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Egusi_soup_with_pounded_yam_and_assorted_meats.jpg"
+  },
+  "ng-jollof-rice": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jollof_rice_with_boiled_egg_and_fried_chicken.jpg",
+    "artist": "daSupremo",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jollof_rice_with_boiled_egg_and_fried_chicken.jpg"
+  },
+  "sn-thieboudienne": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ceebu_Jen%2C_Senegalese_dish.jpg",
+    "artist": "Alweaver2",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ceebu_Jen,_Senegalese_dish.jpg"
+  },
+  "sn-yassa-chicken": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Poulet_yassa_01.jpg/1280px-Poulet_yassa_01.jpg",
+    "artist": "Arnaud 25",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Poulet_yassa_01.jpg"
+  },
+  "za-bobotie": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bobotie_South_Africa.jpg/1280px-Bobotie_South_Africa.jpg",
+    "artist": "Olivier Lemoine",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bobotie_South_Africa.jpg"
+  }
+}
